@@ -69,3 +69,4 @@ Distortion applies to the reflected copy, so the original footage stays untouche
 Redgiant Vfx Reflection is a third-party plugin for Windows compositing software. Red Giant and related marks belong to their respective owners. Feature names and shortcut behavior may change between releases.
 
 <!-- m:2a9573f1aa -->
+
